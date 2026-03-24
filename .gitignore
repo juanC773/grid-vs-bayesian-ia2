@@ -1,0 +1,10 @@
+# Resultados demasiado grandes para GitHub (>100 MB)
+resultados_bayesian.joblib
+resultados_grid_search.joblib
+
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
